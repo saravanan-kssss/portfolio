@@ -11,10 +11,10 @@ PROFILE = {
         "My work sits at the intersection of full-stack engineering and applied AI, where clean backend architecture meets the cutting edge of large language models.",
     ],
     "location": "India",
-    "email": "saravanan.dev@outlook.com",
+    "email": "srvnnkrn@gmail.com",
     "social": {
-        "github": "https://github.com/saravanan",
-        "linkedin": "https://linkedin.com/in/saravanan",
+        "github": "https://github.com/saravanan-kssss",
+        "linkedin": "https://linkedin.com/",
     },
     "resume_url": "/static/resume.pdf",
 }
