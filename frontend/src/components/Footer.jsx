@@ -15,9 +15,9 @@ export default function Footer() {
 
         <div className="flex items-center gap-6">
           {[
-            { href: 'https://github.com/saravanan', icon: Github },
+            { href: 'https://github.com/saravanan-kssss', icon: Github },
             { href: 'https://linkedin.com/in/saravanan', icon: Linkedin },
-            { href: 'mailto:saravanan.dev@outlook.com', icon: Mail },
+            { href: 'mailto:srvnnkrn@gmail.com', icon: Mail },
           ].map((item) => (
             <a
               key={item.href}

@@ -8,14 +8,14 @@ import { Mail, Github, Linkedin, ArrowUpRight } from 'lucide-react';
 const LINKS = [
   {
     label: 'Email',
-    value: 'saravanan.dev@outlook.com',
-    href: 'mailto:saravanan.dev@outlook.com',
+    value: 'srvnnkrn@gmail.com',
+    href: 'mailto:srvnnkrn@gmail.com',
     icon: Mail,
   },
   {
     label: 'GitHub',
-    value: 'github.com/saravanan',
-    href: 'https://github.com/saravanan',
+    value: 'github.com/saravanan-kssss',
+    href: 'https://github.com/saravanan-kssss',
     icon: Github,
   },
   {
@@ -95,7 +95,7 @@ export default function Contact() {
           <div className="mt-20 text-center">
             <Magnet strength={0.15}>
               <a
-                href="mailto:saravanan.dev@outlook.com"
+                href="mailto:srvnnkrn@gmail.com"
                 className="inline-flex items-center gap-3 px-10 py-5 bg-accent text-[#050505] font-bold text-sm tracking-wider uppercase rounded-full hover:scale-[1.03] transition-transform"
               >
                 <ShinyText speed={4}>
